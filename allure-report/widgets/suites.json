@@ -1,0 +1,1 @@
+{"total":2,"items":[{"uid":"40df6deb4ed5af7e04f3480608b21c6b","name":"tests\\example.spec.js","statistic":{"failed":0,"broken":0,"skipped":0,"passed":2,"unknown":0,"total":2}},{"uid":"f523f0723317dc332f694930d5d4a93c","name":"tests\\herokuapp_pom.spec.js","statistic":{"failed":0,"broken":0,"skipped":0,"passed":2,"unknown":0,"total":2}}]}

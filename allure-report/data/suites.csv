@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","2121","2. Динамічне керування кнопками на сторінці (POM)","","2026-05-21","passed","2026-05-21","E2E автотести за шаблоном Page Object Model (Варіант 12)","tests\herokuapp_pom.spec.js","",""
+"","5006","1. Успішне заповнення форми та авторизація","","2026-05-21","passed","2026-05-21","E2E системні тести для The Internet Herokuapp (Варіант 12)","tests\example.spec.js","",""
+"","2111","2. Динамічне додавання та видалення кнопок на сторінці","","2026-05-21","passed","2026-05-21","E2E системні тести для The Internet Herokuapp (Варіант 12)","tests\example.spec.js","",""
+"","5044","1. Успішна авторизація користувача (POM)","","2026-05-21","passed","2026-05-21","E2E автотести за шаблоном Page Object Model (Варіант 12)","tests\herokuapp_pom.spec.js","",""
